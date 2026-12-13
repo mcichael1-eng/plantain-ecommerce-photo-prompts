@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "license": "MIT",
+  "placeholder": "{{PRODUCT}}",
+  "source_catalog": "https://plantainprompts.com",
+  "compatible_models": [
+    "ChatGPT (GPT-4o / ImageGen)",
+    "Google Gemini",
+    "Midjourney",
+    "FLUX"
+  ],
+  "template_count": 29,
+  "templates": [
+    {
+      "id": "graphic-engagement-pearl-room",
+      "title": "Graphic Engagement Pearl Room",
+      "scene_url": "https://plantainprompts.com/p/graphic-engagement-pearl-room/",
+      "template": "{{PRODUCT}} rests directly on a full pearl-gray marble dining table for an engagement gathering, in the foreground with an open view behind, with simple flowers, plain ribbon loops and soft curtains in the distance; keep all props away from it and use realistic everyday scale. Use hard directional light with crisp shadows and clean reflected fill, an overhead flat lay with a natural lens feel, monochrome cream and white accents in the surrounding decor, and a graphic playful mood. Create one portrait-format 2:3 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "overcast-cedar-spa-rest-chair",
+      "title": "Overcast Cedar Spa Rest Chair",
+      "scene_url": "https://plantainprompts.com/p/overcast-cedar-spa-rest-chair/",
+      "template": "{{PRODUCT}} rests directly on the full woven cotton seat of a spa lounge chair, centered with a generous clear margin, with cedar walls, a plain water carafe on a distant counter and frosted windows; keep all props away from it and use realistic everyday scale. Use broad soft overcast daylight and light open shadows, a wide shot at eye level with a natural 35 mm lens feel, monochrome cream and white accents in the surrounding decor, and a fresh airy mood. Create one portrait-format 2:3 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "graphic-leather-stitching-loft",
+      "title": "Graphic Leather Stitching Loft",
+      "scene_url": "https://plantainprompts.com/p/graphic-leather-stitching-loft/",
+      "template": "{{PRODUCT}} rests directly on a full natural cork worktable, in the foreground with an open view behind, with plain leather rolls, thread reels and a closed sewing box kept at the back; keep all props away from it and use realistic everyday scale. Use hard directional light with crisp shadows and clean reflected fill, an overhead flat lay with a natural lens feel, deep olive and ivory accents in the surrounding decor, and a graphic playful mood. Create one landscape-format 3:2 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "graphic-library-tea-alcove",
+      "title": "Graphic Library Tea Alcove",
+      "scene_url": "https://plantainprompts.com/p/graphic-library-tea-alcove/",
+      "template": "{{PRODUCT}} rests directly on a full sage-painted cafe table, right of center with clear space to the left, with tall shelves of blank-spined books, a plain teacup and a shaded reading lamp; keep all props away from it and use realistic everyday scale. Use hard directional light with crisp shadows and clean reflected fill, an overhead flat lay with a natural lens feel, soft lilac and butter yellow accents in the surrounding decor, and a graphic playful mood. Create one square-format 1:1 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "graphic-copper-bath-dressing-room",
+      "title": "Graphic Copper Bath Dressing Room",
+      "scene_url": "https://plantainprompts.com/p/graphic-copper-bath-dressing-room/",
+      "template": "{{PRODUCT}} rests directly on a full copper-clad bathroom counter, centered with a generous clear margin, with a large mirror, plain ceramic bottles and soft woven curtains; keep all props away from it and use realistic everyday scale. Use hard directional light with crisp shadows and clean reflected fill, an overhead flat lay with a natural lens feel, monochrome charcoal and silver accents in the surrounding decor, and a graphic playful mood. Create one landscape-format 3:2 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "overcast-rainy-brick-bistro",
+      "title": "Overcast Rainy Brick Bistro",
+      "scene_url": "https://plantainprompts.com/p/overcast-rainy-brick-bistro/",
+      "template": "{{PRODUCT}} rests directly on a full red brick window ledge built into a cafe, right of center with clear space to the left, with rainy glass, hanging ferns and empty cafe chairs in the distance; keep all props away from it and use realistic everyday scale. Use broad soft overcast daylight and light open shadows, a wide shot at eye level with a natural 35 mm lens feel, deep olive and ivory accents in the surrounding decor, and a fresh airy mood. Create one square-format 1:1 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "dappled-alpine-breakfast-window",
+      "title": "Dappled Alpine Breakfast Window",
+      "scene_url": "https://plantainprompts.com/p/dappled-alpine-breakfast-window/",
+      "template": "{{PRODUCT}} rests directly on the full ash dining table in a mountain lodge, left of center with clear space to the right, with a tall window overlooking snowy peaks, a plain ceramic cup and folded napkin far back; keep all props away from it and use realistic everyday scale. Use dappled sunlight with soft leaf shadows and gentle reflected fill, a close-up three-quarter view with an 85 mm lens feel, cherry red and cream accents in the surrounding decor, and a natural editorial mood. Create one landscape-format 3:2 product photograph showing the entire product with generous breathing room and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "airy-blue-wedding-reception",
+      "title": "Airy Blue Wedding Reception",
+      "scene_url": "https://plantainprompts.com/p/airy-blue-wedding-reception/",
+      "template": "{{PRODUCT}} rests directly on a full powder blue tablecloth on a wedding reception table, centered with a wide clear margin around it, with clear glasses, white flowers and hanging ivory fabric in the distance and all props kept away from it. Use broad diffused daylight-style lighting, a wide eye-level view with a natural lens feel, ivory and soft aqua accents in the background props, and a fresh airy mood. Create one portrait-format 2:3 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "graphic-weaving-workshop",
+      "title": "Graphic Weaving Workshop",
+      "scene_url": "https://plantainprompts.com/p/graphic-weaving-workshop/",
+      "template": "{{PRODUCT}} rests directly on a full whitewashed pine worktable, near the foreground with an open view behind it, with a wooden loom, cotton thread cones and woven samples hanging on the wall and all props kept away from it. Use hard directional light with clean diagonal shadows and gentle fill, an overhead flat lay with orderly edge props, cobalt and vibrant coral accents in the background props, and a graphic playful mood. Create one landscape-format 3:2 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "neon-airport-waiting-bench",
+      "title": "Neon Airport Waiting Bench",
+      "scene_url": "https://plantainprompts.com/p/neon-airport-waiting-bench/",
+      "template": "{{PRODUCT}} rests directly on the entire tan leather seat of a terminal bench, near the foreground with an open view behind it, with tall glass windows, distant aircraft shapes and a plain luggage case kept far back. Use cyan and magenta colored edge lighting balanced by a soft white key light, a low-angle view with strong depth and a clearly lit product, cyan and magenta accents in the background props, and a bold modern mood. Create one square-format 1:1 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "neon-black-velvet-horizon",
+      "title": "Neon Black Velvet Horizon",
+      "scene_url": "https://plantainprompts.com/p/neon-black-velvet-horizon/",
+      "template": "{{PRODUCT}} rests directly on a continuous black velvet studio floor, left of center with open space to the right, with a broad empty dark background with a distant oval pool of light and all props kept away from it. Use cyan and magenta colored edge lighting balanced by a soft white key light, a low-angle view with strong depth and a clearly lit product, cyan and magenta accents in the background props, and a bold modern mood. Create one landscape-format 3:2 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "neon-white-lattice-shadow",
+      "title": "Neon White Lattice Shadow",
+      "scene_url": "https://plantainprompts.com/p/neon-white-lattice-shadow/",
+      "template": "{{PRODUCT}} rests directly on a continuous warm white studio floor, centered with a wide clear margin around it, with an empty white wall crossed by oversized lattice shadows and all props kept away from it. Use cyan and magenta colored edge lighting balanced by a soft white key light, a low-angle view with strong depth and a clearly lit product, cyan and magenta accents in the background props, and a bold modern mood. Create one landscape-format 3:2 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "graphic-soft-carpet-library",
+      "title": "Graphic Soft Carpet Library",
+      "scene_url": "https://plantainprompts.com/p/graphic-soft-carpet-library/",
+      "template": "{{PRODUCT}} rests directly on a continuous pale blue wool carpet, centered with a wide clear margin around it, with low shelves of blank-spined books, an ochre chair and a broad window and all props kept away from it. Use hard directional light with clean diagonal shadows and gentle fill, an overhead flat lay with orderly edge props, cobalt and vibrant coral accents in the background props, and a graphic playful mood. Create one portrait-format 2:3 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    },
+    {
+      "id": "clay-olive-vintage-sunroom",
+      "title": "Clay Olive Vintage Sunroom",
+      "scene_url": "https://plantainprompts.com/p/clay-olive-vintage-sunroom/",
+      "template": "{{PRODUCT}} rests directly on the continuous terracotta tiled floor in a vintage sunroom with cane chairs, plain cushions and patterned floor tiles, slightly right of center with open space on the left, with all decoration kept away from the product and the main surface extending well beyond it. Use warm angled light with gentle shadows, a direct overhead view with a natural lens feel, restrained olive green and terracotta accents in the nearby fabrics and props, and a warm rustic mood. Create one landscape-format 3:2 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "linen-navy-vintage-sunroom",
+      "title": "Linen Navy Vintage Sunroom",
+      "scene_url": "https://plantainprompts.com/p/linen-navy-vintage-sunroom/",
+      "template": "{{PRODUCT}} rests directly on the cream linen seat of a sofa, with the product touching the seat itself in a vintage sunroom with cane chairs, plain cushions and patterned floor tiles, slightly left of center with open space on the right, with all decoration kept away from the product and the main surface extending well beyond it. Use soft overhead light with delicate side shadows, a high angled view with a natural lens feel, restrained navy and cream accents in the nearby fabrics and props, and an elegant relaxed mood. Create one landscape-format 3:2 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "linen-navy-perfume-gallery",
+      "title": "Linen Navy Perfume Gallery",
+      "scene_url": "https://plantainprompts.com/p/linen-navy-perfume-gallery/",
+      "template": "{{PRODUCT}} rests directly on the cream linen seat of a sofa, with the product touching the seat itself in a perfume gallery with empty unbranded glass bottles and soft stone wall panels, near the front with a long view into the room, with all decoration kept away from the product and the main surface extending well beyond it. Use soft overhead light with delicate side shadows, a high angled view with a natural lens feel, restrained navy and cream accents in the nearby fabrics and props, and an elegant relaxed mood. Create one square-format 1:1 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "slate-amber-stationery-atelier",
+      "title": "Slate Amber Stationery Atelier",
+      "scene_url": "https://plantainprompts.com/p/slate-amber-stationery-atelier/",
+      "template": "{{PRODUCT}} rests directly on the continuous dark slate countertop in a stationery workshop with blank notebooks, plain envelopes and unmarked pencils, set diagonally across the frame, with all decoration kept away from the product and the main surface extending well beyond it. Use warm directional light with subtle rim highlights, a close three-quarter view with a natural lens feel, restrained amber and charcoal accents in the nearby fabrics and props, and a dramatic cozy mood. Create one landscape-format 3:2 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "slate-amber-modern-foyer",
+      "title": "Slate Amber Modern Foyer",
+      "scene_url": "https://plantainprompts.com/p/slate-amber-modern-foyer/",
+      "template": "{{PRODUCT}} rests directly on the continuous dark slate countertop in a modern home foyer with a curved mirror, a plain ceramic vase and a simple coat rail, near the front with a long view into the room, with all decoration kept away from the product and the main surface extending well beyond it. Use warm directional light with subtle rim highlights, a direct overhead view with a natural lens feel, restrained amber and charcoal accents in the nearby fabrics and props, and a dramatic cozy mood. Create one landscape-format 3:2 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "metal-plum-spa-reception",
+      "title": "Metal Plum Spa Reception",
+      "scene_url": "https://plantainprompts.com/p/metal-plum-spa-reception/",
+      "template": "{{PRODUCT}} rests directly on the bare brushed metal worktable in a serene spa reception area with folded towels, smooth stones and frosted glass, slightly right of center with open space on the left, with all decoration kept away from the product and the main surface extending well beyond it. Use controlled soft highlights with a darker background, a high angled view with a natural lens feel, restrained plum and silver accents in the nearby fabrics and props, and a refined editorial mood. Create one landscape-format 3:2 photograph with the entire product clearly visible and generous space around it; put nothing between it and the main surface, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "stone-rain-hydrangea-terrace",
+      "title": "Stone Rain Hydrangea Terrace",
+      "scene_url": "https://plantainprompts.com/p/stone-rain-hydrangea-terrace/",
+      "template": "{{PRODUCT}} rests on a smooth flat gray stone slab set on a wide terrace table overlooking garden beds of blue hydrangeas, with nearby plants kept to the sides and the garden softly blurred behind. Use diffused light after a light rain with tiny droplets on distant leaves, a low angle with a natural lens feel, deep green, gray and muted blue colors, and a serene natural mood. Create one square-format 1:1 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "flat-phone-navy-executive-desk",
+      "title": "Flat Phone Navy Executive Desk",
+      "scene_url": "https://plantainprompts.com/p/flat-phone-navy-executive-desk/",
+      "template": "{{PRODUCT}} appears as one centered catalog photograph on the screen of an unbranded silver smartphone lying flat on a walnut desk with a navy desk mat and plain brass lamp, with a plain cream screen background and a wide empty border around the product. Use soft warm office light, a direct overhead flat lay, navy and walnut colors and a refined professional mood, keeping the product image crisp and the device reflections subtle. Create one portrait-format 2:3 device mockup photograph with the entire device and screen clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "soft-apricot-two-level-stage",
+      "title": "Soft Apricot Two Level Stage",
+      "scene_url": "https://plantainprompts.com/p/soft-apricot-two-level-stage/",
+      "template": "{{PRODUCT}} rests on the lower level of a simple two-level wooden studio stage with a clean wall behind in a professional photography studio. Use bright side studio light producing clear gentle shadows, a low angle with a natural lens feel, a soft apricot and muted pink palette on the background and set, and a playful editorial mood. Create one landscape-format 3:2 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "warm-sand-cork-block",
+      "title": "Warm Sand Cork Block",
+      "scene_url": "https://plantainprompts.com/p/warm-sand-cork-block/",
+      "template": "{{PRODUCT}} rests on a broad natural cork block against a clean studio paper backdrop in a professional photography studio. Use a large soft studio light from the left with a gentle fill, an eye-level view with a natural lens feel, a warm sand and cream palette on the background and set, and a quiet minimal mood. Create one landscape-format 3:2 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "sage-folded-ribbon",
+      "title": "Sage Folded Ribbon",
+      "scene_url": "https://plantainprompts.com/p/sage-folded-ribbon/",
+      "template": "{{PRODUCT}} rests on a broad pale sage ceramic platform in front of wide abstract folded ribbons that weave through the distant background. Use diffused window-like light with soft shadows, a three-quarter view with a natural lens feel, sage, ivory and sand colors, and a serene natural mood. Create one square-format 1:1 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "christmas-lilac-snow-globe",
+      "title": "Christmas Lilac Snow Globe",
+      "scene_url": "https://plantainprompts.com/p/christmas-lilac-snow-globe/",
+      "template": "{{PRODUCT}} rests on a lilac pedestal beside a clear snow globe containing a tiny white Christmas tree and silver snowflake ornaments. Use soft studio light, a three-quarter view, lilac and white colors, and a gentle whimsical mood. Create one portrait-format 2:3 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "thanksgiving-walnut-display-box",
+      "title": "Thanksgiving Walnut Display Box",
+      "scene_url": "https://plantainprompts.com/p/thanksgiving-walnut-display-box/",
+      "template": "{{PRODUCT}} rests on the lid of a plain walnut display box in a beige studio, with two ivory gourds and one sculptural dried leaf at the back for Thanksgiving. Use focused soft side light, a low angle, walnut and beige colors, and a minimal artisan mood. Create one square-format 1:1 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "white-brick-mantel",
+      "title": "White Brick Mantel",
+      "scene_url": "https://plantainprompts.com/p/white-brick-mantel/",
+      "template": "{{PRODUCT}} rests on a whitewashed brick mantel beneath a Thanksgiving garland of rust leaves, with two empty amber glass vases to one side. Use cool daylight, a three-quarter view, white and burnt orange colors, and a cozy cottage mood. Create one square-format 1:1 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "candlelit-dinner-table",
+      "title": "Candlelit Dinner Table",
+      "scene_url": "https://plantainprompts.com/p/candlelit-dinner-table/",
+      "template": "{{PRODUCT}} rests on a dark wooden dining table, with empty clear glasses and lit taper candles placed safely well behind it. Use warm candlelight with gentle fill light, an eye-level view, amber and chocolate colors, and an intimate romantic mood. Create one square-format 1:1 product photograph with the entire product clearly visible, generous space on every side, with no text, watermarks, or extra logos."
+    },
+    {
+      "id": "neon-pet-road-trip",
+      "title": "Neon Pet Road Trip",
+      "scene_url": "https://plantainprompts.com/p/neon-pet-road-trip/",
+      "template": "{{PRODUCT}} rests directly on the full gray upholstery of a parked car seat, left of center with open space to the right, with a folded pet blanket, a plain travel bowl and a sunlit landscape beyond the window and all props kept away from it. Use cyan and magenta colored edge lighting balanced by a soft white key light, a low-angle view with strong depth and a clearly lit product, cyan and magenta accents in the background props, and a bold modern mood. Create one square-format 1:1 product photograph with the entire product clearly visible and nothing between it and the main surface; keep the frame free of text, watermarks, and extra logos."
+    }
+  ]
+}
